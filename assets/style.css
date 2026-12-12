@@ -48,3 +48,12 @@ footer{border-top:1px solid var(--line);background:var(--bg2);padding:28px 0 40p
 .case details{border:1px solid var(--line);border-radius:10px;margin:12px 0 0;padding:0 16px}
 .case summary{cursor:pointer;font-weight:700;color:var(--gold);padding:14px 0;min-height:48px}
 .case details[open]{padding-bottom:14px}.case .rules li{color:var(--muted)}.case .rules b{color:var(--text)}
+.hero.online{grid-template-columns:minmax(0,1fr)}.hero.online .shot{max-width:100%}
+@media(min-width:900px){.hero.online{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.prose p{max-width:68ch}.feats{margin:0;padding-left:22px;max-width:68ch}.feats li{padding:3px 0}
+.clist{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin:0 0 6px}
+.clist article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.clist h4{font:700 19px/1.25 Montserrat,system-ui,sans-serif;color:#fff;margin:2px 0 8px}
+.clist .meta{color:var(--sky);font-size:13px;font-weight:700;margin:0}.clist p.story{color:var(--muted);font-size:15px;margin:0}
+h3.grp{font-size:24px;color:var(--gold);margin:30px 0 14px}
+.faq dt{font-weight:700;color:#fff;margin-top:16px}.faq dd{margin:4px 0 0;color:var(--muted);max-width:68ch}
